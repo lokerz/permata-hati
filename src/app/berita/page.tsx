@@ -7,13 +7,13 @@ export const metadata: Metadata = {
 export default function BeritaPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-pink-800 mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-blue-800 mb-8">
         Berita
       </h1>
 
       {/* Article */}
-      <article className="bg-white rounded-2xl border border-pink-100 shadow-sm overflow-hidden">
-        <div className="bg-gradient-to-r from-pink-500 to-purple-500 p-6 text-white">
+      <article className="bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
+        <div className="bg-gradient-to-r from-blue-600 to-pink-500 p-6 text-white">
           <span className="text-xs font-medium bg-white/20 px-3 py-1 rounded-full">
             Press Release
           </span>
@@ -21,7 +21,7 @@ export default function BeritaPage() {
             Permata Hati Hadirkan Program &ldquo;Gajian Sale&rdquo; untuk Dukung Akses Terapi
             Tumbuh Kembang Anak
           </h2>
-          <p className="mt-2 text-sm text-pink-100">Bekasi, 2 Mei 2026</p>
+          <p className="mt-2 text-sm text-blue-100">Bekasi, 2 Mei 2026</p>
         </div>
 
         <div className="p-6 md:p-8 space-y-4 text-zinc-600 leading-relaxed">
@@ -46,7 +46,7 @@ export default function BeritaPage() {
             khususnya pada momentum periode gajian.
           </p>
 
-          <blockquote className="border-l-4 border-pink-300 pl-4 py-2 bg-pink-50 rounded-r-lg italic text-zinc-700">
+          <blockquote className="border-l-4 border-pink-400 pl-4 py-2 bg-pink-50 rounded-r-lg italic text-zinc-700">
             &ldquo;Kami memahami bahwa terapi tumbuh kembang merupakan proses berkelanjutan
             yang membutuhkan komitmen jangka panjang. Melalui program Gajian Sale, kami ingin
             memberikan kemudahan bagi keluarga agar anak tetap mendapatkan intervensi yang

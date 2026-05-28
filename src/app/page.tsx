@@ -5,16 +5,16 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-pink-50 via-white to-purple-50 py-20 md:py-28">
+      <section className="bg-gradient-to-br from-blue-50 via-white to-pink-50 py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-4 flex flex-col items-center text-center">
           <Image
             src="/images/logo-permata.png"
             alt="Logo Permata Hati"
-            width={100}
-            height={100}
-            className="rounded-full shadow-lg mb-6"
+            width={200}
+            height={55}
+            className="mb-6"
           />
-          <h1 className="text-3xl md:text-5xl font-bold text-pink-800 leading-tight">
+          <h1 className="text-3xl md:text-5xl font-bold text-blue-800 leading-tight">
             Permata Hati
           </h1>
           <p className="mt-2 text-lg md:text-xl text-pink-600 font-medium">
@@ -27,7 +27,7 @@ export default function Home() {
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Link
               href="/profil"
-              className="px-6 py-3 bg-pink-600 text-white rounded-full font-medium hover:bg-pink-700 transition-colors shadow-md"
+              className="px-6 py-3 bg-blue-600 text-white rounded-full font-medium hover:bg-blue-700 transition-colors shadow-md"
             >
               Tentang Kami
             </Link>
@@ -58,9 +58,9 @@ export default function Home() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="p-6 rounded-xl border border-pink-100 bg-pink-50/50 hover:shadow-md transition-shadow"
+                className="p-6 rounded-xl border border-blue-100 bg-blue-50/50 hover:shadow-md hover:border-pink-200 transition-all"
               >
-                <h3 className="font-semibold text-pink-700 mb-2">{item.title}</h3>
+                <h3 className="font-semibold text-blue-700 mb-2">{item.title}</h3>
                 <p className="text-sm text-zinc-600">{item.desc}</p>
               </div>
             ))}
@@ -69,18 +69,18 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-pink-600 text-white">
+      <section className="py-16 bg-gradient-to-r from-blue-600 to-pink-500 text-white">
         <div className="mx-auto max-w-4xl px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">
             Hubungi Kami
           </h2>
-          <p className="text-pink-100 mb-6">
+          <p className="text-blue-100 mb-6">
             Konsultasikan tumbuh kembang anak Anda bersama tim profesional kami.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm">
             <a
               href="tel:+6281299872287"
-              className="px-6 py-3 bg-white text-pink-700 rounded-full font-medium hover:bg-pink-50 transition-colors"
+              className="px-6 py-3 bg-white text-blue-700 rounded-full font-medium hover:bg-blue-50 transition-colors"
             >
               +62 812-9987-2287
             </a>
