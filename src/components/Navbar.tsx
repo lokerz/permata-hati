@@ -17,7 +17,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-sky-100 shadow-sm">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-brand-light shadow-sm">
       <nav className="mx-auto max-w-6xl flex items-center justify-between px-4 py-3">
         <Link href="/" className="flex items-center gap-3">
           <Image
@@ -34,9 +34,9 @@ export default function Navbar() {
             <li key={link.href}>
               <Link
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-sky-500 ${
+                className={`text-sm font-medium transition-colors hover:text-brand ${
                   pathname === link.href
-                    ? "text-sky-600 border-b-2 border-pink-500 pb-0.5"
+                    ? "text-brand border-b-2 border-pink-500 pb-0.5"
                     : "text-zinc-600"
                 }`}
               >
@@ -64,7 +64,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-sky-100 bg-white px-4 pb-4">
+        <div className="md:hidden border-t border-brand-light bg-white px-4 pb-4">
           <ul className="flex flex-col gap-2 pt-2">
             {navLinks.map((link) => (
               <li key={link.href}>
@@ -73,8 +73,8 @@ export default function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={`block py-2 px-3 rounded-lg text-sm font-medium transition-colors ${
                     pathname === link.href
-                      ? "bg-sky-50 text-sky-600"
-                      : "text-zinc-600 hover:bg-sky-50 hover:text-sky-500"
+                      ? "bg-brand-light text-brand"
+                      : "text-zinc-600 hover:bg-brand-light hover:text-brand"
                   }`}
                 >
                   {link.label}

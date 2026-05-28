@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 export default function GaleriPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-sky-700 mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-brand-dark mb-8">
         Galeri
       </h1>
 
@@ -18,7 +18,7 @@ export default function GaleriPage() {
           Brosur
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="rounded-xl overflow-hidden border border-brand-mid shadow-sm hover:shadow-md transition-shadow">
             <Image
               src="/images/brosur-a.jpeg"
               alt="Brosur Permata Hati - Halaman 1"
@@ -27,7 +27,7 @@ export default function GaleriPage() {
               className="w-full h-auto object-cover"
             />
           </div>
-          <div className="rounded-xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="rounded-xl overflow-hidden border border-brand-mid shadow-sm hover:shadow-md transition-shadow">
             <Image
               src="/images/brosur-b.jpeg"
               alt="Brosur Permata Hati - Halaman 2"
@@ -45,7 +45,7 @@ export default function GaleriPage() {
           Foto Kegiatan Komunikasi Perusahaan
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="rounded-xl overflow-hidden border border-brand-mid shadow-sm hover:shadow-md transition-shadow">
             <Image
               src="/images/kegiatan-a.webp"
               alt="Kegiatan komunikasi perusahaan Permata Hati 1"
@@ -57,7 +57,7 @@ export default function GaleriPage() {
               <p className="text-sm text-zinc-600">Kegiatan komunikasi perusahaan</p>
             </div>
           </div>
-          <div className="rounded-xl overflow-hidden border border-sky-100 shadow-sm hover:shadow-md transition-shadow">
+          <div className="rounded-xl overflow-hidden border border-brand-mid shadow-sm hover:shadow-md transition-shadow">
             <Image
               src="/images/kegiatan-b.jpg"
               alt="Kegiatan komunikasi perusahaan Permata Hati 2"
