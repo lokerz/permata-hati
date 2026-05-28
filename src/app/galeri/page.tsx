@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 export default function GaleriPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-brand-dark mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-brand mb-8">
         Galeri
       </h1>
 

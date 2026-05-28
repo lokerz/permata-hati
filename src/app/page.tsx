@@ -10,8 +10,8 @@ export default function Home() {
           <Image
             src="/images/logo-permata.png"
             alt="Permata Hati - Pusat Tumbuh Kembang Anak"
-            width={280}
-            height={77}
+            width={364}
+            height={100}
             className="mb-6"
             priority
           />
@@ -22,7 +22,7 @@ export default function Home() {
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Link
               href="/profil"
-              className="px-6 py-3 bg-brand text-white rounded-full font-medium hover:bg-brand-dark transition-colors shadow-md"
+              className="px-6 py-3 bg-brand text-white rounded-full font-medium hover:bg-brand transition-colors shadow-md"
             >
               Tentang Kami
             </Link>
@@ -39,7 +39,7 @@ export default function Home() {
       {/* Layanan Section */}
       <section className="py-16 bg-white">
         <div className="mx-auto max-w-6xl px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center text-zinc-800 mb-12">
+          <h2 className="text-2xl md:text-3xl font-bold text-center text-brand mb-12">
             Layanan Kami
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

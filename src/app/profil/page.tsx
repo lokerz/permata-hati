@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 export default function ProfilPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-brand-dark mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-brand mb-8">
         Profil Perusahaan
       </h1>
 
@@ -80,7 +80,7 @@ export default function ProfilPage() {
                 item.level === "top"
                   ? "bg-gradient-to-r from-brand to-pink-500 text-white border-transparent sm:col-span-2 text-center"
                   : item.level === "mid"
-                  ? "bg-brand-light text-brand-dark border-brand-mid"
+                  ? "bg-brand-light text-brand border-brand-mid"
                   : "bg-zinc-50 text-zinc-700 border-zinc-200"
               }`}
             >
