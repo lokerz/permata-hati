@@ -9,17 +9,12 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4 flex flex-col items-center text-center">
           <Image
             src="/images/logo-permata.png"
-            alt="Logo Permata Hati"
-            width={200}
-            height={55}
+            alt="Permata Hati - Pusat Tumbuh Kembang Anak"
+            width={280}
+            height={77}
             className="mb-6"
+            priority
           />
-          <h1 className="text-3xl md:text-5xl font-bold text-brand-dark leading-tight">
-            Permata Hati
-          </h1>
-          <p className="mt-2 text-lg md:text-xl text-pink-600 font-medium">
-            Pusat Layanan Tumbuh Kembang Anak Indonesia
-          </p>
           <p className="mt-6 max-w-2xl text-zinc-600 leading-relaxed">
             Menyediakan layanan asesmen psikologis, terapi wicara, terapi sensori integrasi,
             fisioterapi, behavior therapy, serta program kesiapan sekolah bagi anak.
