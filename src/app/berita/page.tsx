@@ -7,13 +7,13 @@ export const metadata: Metadata = {
 export default function BeritaPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-blue-800 mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-sky-700 mb-8">
         Berita
       </h1>
 
       {/* Article */}
-      <article className="bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
-        <div className="bg-gradient-to-r from-blue-600 to-pink-500 p-6 text-white">
+      <article className="bg-white rounded-2xl border border-sky-100 shadow-sm overflow-hidden">
+        <div className="bg-gradient-to-r from-sky-500 to-pink-500 p-6 text-white">
           <span className="text-xs font-medium bg-white/20 px-3 py-1 rounded-full">
             Press Release
           </span>
@@ -21,7 +21,7 @@ export default function BeritaPage() {
             Permata Hati Hadirkan Program &ldquo;Gajian Sale&rdquo; untuk Dukung Akses Terapi
             Tumbuh Kembang Anak
           </h2>
-          <p className="mt-2 text-sm text-blue-100">Bekasi, 2 Mei 2026</p>
+          <p className="mt-2 text-sm text-sky-100">Bekasi, 2 Mei 2026</p>
         </div>
 
         <div className="p-6 md:p-8 space-y-4 text-zinc-600 leading-relaxed">

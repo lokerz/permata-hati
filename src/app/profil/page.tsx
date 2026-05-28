@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 export default function ProfilPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-blue-800 mb-8">
+      <h1 className="text-3xl md:text-4xl font-bold text-sky-700 mb-8">
         Profil Perusahaan
       </h1>
 
@@ -29,7 +29,7 @@ export default function ProfilPage() {
         <h2 className="text-xl font-bold text-zinc-800 mb-4 border-l-4 border-pink-500 pl-4">
           Visi
         </h2>
-        <div className="bg-blue-50 rounded-xl p-6 border border-blue-100">
+        <div className="bg-sky-50 rounded-xl p-6 border border-sky-100">
           <p className="text-zinc-700 leading-relaxed italic">
             &ldquo;Menjadi pusat tumbuh kembang anak yang profesional, terpercaya, dan
             berkualitas tinggi bagi anak-anak, termasuk anak berkebutuhan khusus.&rdquo;
@@ -78,9 +78,9 @@ export default function ProfilPage() {
               key={item.role}
               className={`p-4 rounded-lg border ${
                 item.level === "top"
-                  ? "bg-gradient-to-r from-blue-600 to-pink-500 text-white border-transparent sm:col-span-2 text-center"
+                  ? "bg-gradient-to-r from-sky-500 to-pink-500 text-white border-transparent sm:col-span-2 text-center"
                   : item.level === "mid"
-                  ? "bg-blue-50 text-blue-800 border-blue-200"
+                  ? "bg-sky-50 text-sky-700 border-sky-200"
                   : "bg-zinc-50 text-zinc-700 border-zinc-200"
               }`}
             >
