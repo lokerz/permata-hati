@@ -6,25 +6,25 @@ export const metadata: Metadata = {
 
 export default function BeritaPage() {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-12 md:py-16">
-      <h1 className="text-3xl md:text-4xl font-bold text-brand mb-8">
+    <div className="mx-auto max-w-4xl px-6 py-16 md:py-24">
+      <h1 className="text-3xl md:text-5xl font-bold text-brand mb-12">
         Berita
       </h1>
 
       {/* Article */}
-      <article className="bg-white rounded-2xl border border-brand-mid shadow-sm overflow-hidden">
-        <div className="bg-gradient-to-r from-brand to-pink-500 p-6 text-white">
-          <span className="text-xs font-medium bg-white/20 px-3 py-1 rounded-full">
+      <article className="bg-white rounded-3xl border border-zinc-100 shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <div className="bg-gradient-to-r from-brand to-pink-400 p-8 md:p-10 text-white animate-gradient">
+          <span className="text-xs font-medium bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-full">
             Press Release
           </span>
-          <h2 className="mt-4 text-xl md:text-2xl font-bold leading-tight">
+          <h2 className="mt-5 text-xl md:text-2xl font-bold leading-tight">
             Permata Hati Hadirkan Program &ldquo;Gajian Sale&rdquo; untuk Dukung Akses Terapi
             Tumbuh Kembang Anak
           </h2>
-          <p className="mt-2 text-sm text-white/80">Bekasi, 2 Mei 2026</p>
+          <p className="mt-3 text-sm text-white/70">Bekasi, 2 Mei 2026</p>
         </div>
 
-        <div className="p-6 md:p-8 space-y-4 text-zinc-600 leading-relaxed">
+        <div className="p-8 md:p-10 space-y-5 text-zinc-500 leading-relaxed">
           <p>
             Permata Hati – Pusat Layanan Tumbuh Kembang Anak Indonesia, pusat layanan tumbuh
             kembang anak di Bekasi, menghadirkan program promosi bertajuk
@@ -46,12 +46,12 @@ export default function BeritaPage() {
             khususnya pada momentum periode gajian.
           </p>
 
-          <blockquote className="border-l-4 border-pink-400 pl-4 py-2 bg-pink-50 rounded-r-lg italic text-zinc-700">
+          <blockquote className="border-l-4 border-pink-300 pl-6 py-4 bg-pink-50/50 rounded-r-2xl italic text-zinc-600">
             &ldquo;Kami memahami bahwa terapi tumbuh kembang merupakan proses berkelanjutan
             yang membutuhkan komitmen jangka panjang. Melalui program Gajian Sale, kami ingin
             memberikan kemudahan bagi keluarga agar anak tetap mendapatkan intervensi yang
             optimal.&rdquo;
-            <span className="block mt-2 text-sm not-italic text-zinc-500">
+            <span className="block mt-3 text-sm not-italic text-zinc-400">
               — Perwakilan Manajemen Permata Hati
             </span>
           </blockquote>
@@ -67,9 +67,9 @@ export default function BeritaPage() {
             anak melalui layanan terapi yang profesional, sistematis, dan berkesinambungan.
           </p>
 
-          <div className="mt-8 pt-6 border-t border-zinc-200">
-            <h3 className="font-semibold text-zinc-800 mb-2">Kontak Media</h3>
-            <p className="text-sm text-zinc-500">
+          <div className="mt-10 pt-8 border-t border-zinc-100">
+            <h3 className="font-semibold text-zinc-700 mb-3">Kontak Media</h3>
+            <p className="text-sm text-zinc-400">
               Permata Hati – Pusat Layanan Tumbuh Kembang Anak<br />
               Bekasi, Jawa Barat<br />
               Telepon: +62 812-9987-2287<br />
